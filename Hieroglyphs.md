@@ -1,7 +1,5 @@
 This page will be updated in due course.
 
-For now please visit https://www.GodElectric.org/hieroglyphs to view the true decoding of Electricity and Magnetism into the Sacred and Ancient Hieroglyphs!
-
 # Hieroglyphs
 For more details see https://www.GodElectric.org/hieroglyphs
 ***
@@ -16,4 +14,6 @@ Mankind and the current empire / civilization has modelled Electricity as either
 
 Used in the hieroglyphic scripture to describe the Ionosphere, Sun, Stars and even entire Galaxies as the Anode or Positive Charge when using GodElectric decoding of the hieroglyphs.
 ***
-To be continued later...
+To be updated later...
+
+Please visit https://www.GodElectric.org/hieroglyphs to view the true decoding of Electricity and Magnetism into the Sacred and Ancient Hieroglyphs!
